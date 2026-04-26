@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'package:seven_traveler_bot/set_bot.dart';
+
 
 // =======================
 // MEMORY
