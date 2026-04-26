@@ -1,6 +1,10 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
+import 'dart:io';
+
+final String baseUrl =
+    "https://api.telegram.org/bot${Platform.environment['BOT_TOKEN']}";
 
 // =======================
 // MEMORY
